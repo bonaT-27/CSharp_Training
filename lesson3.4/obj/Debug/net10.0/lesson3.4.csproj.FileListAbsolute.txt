@@ -1,0 +1,14 @@
+/home/bonat/Documents/Dotnet_Training/lesson3.4/bin/Debug/net10.0/lesson3.4
+/home/bonat/Documents/Dotnet_Training/lesson3.4/bin/Debug/net10.0/lesson3.4.deps.json
+/home/bonat/Documents/Dotnet_Training/lesson3.4/bin/Debug/net10.0/lesson3.4.runtimeconfig.json
+/home/bonat/Documents/Dotnet_Training/lesson3.4/bin/Debug/net10.0/lesson3.4.dll
+/home/bonat/Documents/Dotnet_Training/lesson3.4/bin/Debug/net10.0/lesson3.4.pdb
+/home/bonat/Documents/Dotnet_Training/lesson3.4/obj/Debug/net10.0/lesson3.4.GeneratedMSBuildEditorConfig.editorconfig
+/home/bonat/Documents/Dotnet_Training/lesson3.4/obj/Debug/net10.0/lesson3.4.AssemblyInfoInputs.cache
+/home/bonat/Documents/Dotnet_Training/lesson3.4/obj/Debug/net10.0/lesson3.4.AssemblyInfo.cs
+/home/bonat/Documents/Dotnet_Training/lesson3.4/obj/Debug/net10.0/lesson3.4.csproj.CoreCompileInputs.cache
+/home/bonat/Documents/Dotnet_Training/lesson3.4/obj/Debug/net10.0/lesson3.4.dll
+/home/bonat/Documents/Dotnet_Training/lesson3.4/obj/Debug/net10.0/refint/lesson3.4.dll
+/home/bonat/Documents/Dotnet_Training/lesson3.4/obj/Debug/net10.0/lesson3.4.pdb
+/home/bonat/Documents/Dotnet_Training/lesson3.4/obj/Debug/net10.0/lesson3.4.genruntimeconfig.cache
+/home/bonat/Documents/Dotnet_Training/lesson3.4/obj/Debug/net10.0/ref/lesson3.4.dll
