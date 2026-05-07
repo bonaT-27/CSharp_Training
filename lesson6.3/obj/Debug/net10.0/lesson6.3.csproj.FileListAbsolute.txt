@@ -1,0 +1,4 @@
+/home/bonat/Documents/Dotnet_Training/lesson6.3/obj/Debug/net10.0/lesson6.3.GeneratedMSBuildEditorConfig.editorconfig
+/home/bonat/Documents/Dotnet_Training/lesson6.3/obj/Debug/net10.0/lesson6.3.AssemblyInfoInputs.cache
+/home/bonat/Documents/Dotnet_Training/lesson6.3/obj/Debug/net10.0/lesson6.3.AssemblyInfo.cs
+/home/bonat/Documents/Dotnet_Training/lesson6.3/obj/Debug/net10.0/lesson6.3.csproj.CoreCompileInputs.cache
