@@ -6,7 +6,9 @@ Console.WriteLine($"p1: {p1.X} ");
 var bob = new Person { Name="Bob" };
 var alice = bob;
 alice.Name="Alice";
-Console.WriteLine($"bob: {bob.Name} ");
-struct Point { public int X; public int Y; }
-//reference type
+bob.Name="Bona";
+Console.WriteLine($"bob: {alice.Name} ");
+// Value type independent objects
+struct Point { public int X,Y;  }
+// //reference type the same object in memory
 class Person { public string Name; }
