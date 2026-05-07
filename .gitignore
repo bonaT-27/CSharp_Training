@@ -1,0 +1,18 @@
+# Build artifacts
+bin/
+obj/
+*.dll
+*.pdb
+*.exe
+*.runtimeconfig.json
+
+# IDE files
+.idea/
+.vs/
+*.user
+*.suo
+
+# Cache files
+*.cache
+*.assets.cache
+*.genruntimeconfig.cache
